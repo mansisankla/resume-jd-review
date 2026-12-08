@@ -1,3 +1,6 @@
+The job description as it was pasted in, unchanged.
+
+```
 Content Strategist — B2B SaaS (Remote, India)
 
 We need someone who can turn product knowledge into a content engine that ranks and converts.
@@ -20,3 +23,4 @@ Requirements
 Nice to have
 - SaaS or developer-tools audience experience
 - Newsletter growth experience
+```

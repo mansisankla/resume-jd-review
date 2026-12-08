@@ -1,3 +1,6 @@
+The resume as it was pasted in. Names, contact details and employer names are swapped; everything else is unchanged.
+
+```
 RAHUL MEHTA
 Pune, India | rahul.mehta@example.com
 
@@ -22,3 +25,4 @@ Campaign planning, copywriting, Instagram, email marketing (Mailchimp), Canva, G
 
 EDUCATION
 BBA Marketing, Symbiosis, 2018
+```

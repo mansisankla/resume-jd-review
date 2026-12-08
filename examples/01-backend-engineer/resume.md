@@ -1,3 +1,6 @@
+The resume as it was pasted in. Names, contact details and employer names are swapped; everything else is unchanged.
+
+```
 PRIYA NAIR
 Bengaluru, India | priya.nair@example.com | +91 98XXX XXXXX | linkedin.com/in/priyanair
 Date of birth: 14 March 1997 | Marital status: Single
@@ -26,3 +29,4 @@ Python, Django, JavaScript, React, MySQL, Git, Jira, HTML/CSS
 
 EDUCATION
 B.E. Computer Science, Savitribai Phule Pune University, 2020 — 7.6 CGPA
+```
